@@ -1,0 +1,145 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "rubricJudge": "0x7C655F92e0ffAf6EddB1F5Af51E416FFf2938F4E",
+  "agentWorkCourt": "0x9bdBA2f9156d3630a3D76897093FAB8210C54D06",
+  "demo": {
+    "jobId": 1,
+    "txs": {
+      "deployRubricJudge": "0xd27163f59e3a4628fc3d7eeb7b092958cff5482504b1e806d82d57b5d98da4c5",
+      "deployAgentWorkCourt": "0x42b4d0184b23beae9a6b89ead1d7d6a9be38571c1b39e162871bf447d2209c5b",
+      "rubricSubmit": "0xd9411104bf399df50f8a461c41825abf701e358a66e27d09131712e4e39dde09",
+      "postJob": "0xcf43475a8913aea76fcfe80b7985ae20839fb07eea1ec725c885e9590f4cf9e0",
+      "submitEvidence": "0xb311ba1c820495e856ba53a108e3bbf4367f0a70b5f6a4ac7e6213cd4286d88d",
+      "judge": "0x4bafedd5381715cb4e564a08b4e3d0268d58cc13e47848cfe492ec5afff9e6da",
+      "finalize": "0x90f5450dc32e5d2fddb35e4c1d14a2782d1ba813f5a3c0712c53cdd2defda4d7"
+    },
+    "verdict": {
+      "results": [
+        {
+          "criterion": "The evidence page heading or title is Example Domain",
+          "pass": true
+        },
+        {
+          "criterion": "The evidence states the domain is for use in documentation examples without needing permission",
+          "pass": true
+        },
+        {
+          "criterion": "The evidence states it is not a service and to avoid relying on it for testing and monitoring purposes",
+          "pass": true
+        }
+      ],
+      "score": 100,
+      "band": "full",
+      "reasoning": "1: <title>Example Domain</title> matches. 2: para states 'for use in documentation examples without needing permission'. 3: para states 'This is not a service; avoid relying on it for testing and monitoring purposes'."
+    },
+    "evidenceUrl": "https://example.com/",
+    "criteria": [
+      "The evidence page heading or title is Example Domain",
+      "The evidence states the domain is for use in documentation examples without needing permission",
+      "The evidence states it is not a service and to avoid relying on it for testing and monitoring purposes"
+    ],
+    "buyer": "0x0BF4633d731C8d2bc0b1a39acF9317aF117EfdC5",
+    "agent": "0xe1d9167aE156bFd14662DB2e885da3b29BcEa540",
+    "depositWei": "50000000000000000",
+    "undeterminedTxs": [
+      {
+        "label": "RubricJudge.submit",
+        "hash": "0x3183c37ec064bc94b893408369cbfcf31afd098733686bb1662a07d3972a4c5d"
+      }
+    ],
+    "rubricVerdictId": "1",
+    "rubricVerdict": {
+      "id": 1,
+      "criteria": [
+        "The evidence page heading or title is Example Domain",
+        "The evidence states the domain is for use in documentation examples without needing permission",
+        "The evidence states it is not a service and to avoid relying on it for testing and monitoring purposes"
+      ],
+      "evidence_url": "https://example.com/",
+      "results": [
+        {
+          "criterion": "The evidence page heading or title is Example Domain",
+          "pass": true
+        },
+        {
+          "criterion": "The evidence states the domain is for use in documentation examples without needing permission",
+          "pass": true
+        },
+        {
+          "criterion": "The evidence states it is not a service and to avoid relying on it for testing and monitoring purposes",
+          "pass": true
+        }
+      ],
+      "score": 100,
+      "band": "full",
+      "reasoning": "1: The HTML title is \"Example Domain\". 2: The paragraph states the domain is \"for use in documentation examples without needing permission.\" 3: It states, \"This is not a service; avoid relying on it for testing and monitoring purposes.\"",
+      "submitter": "0x0bf4633d731c8d2bc0b1a39acf9317af117efdc5"
+    },
+    "settledJob": {
+      "id": 1,
+      "title": "Verify the example.com evidence page",
+      "criteria": [
+        "The evidence page heading or title is Example Domain",
+        "The evidence states the domain is for use in documentation examples without needing permission",
+        "The evidence states it is not a service and to avoid relying on it for testing and monitoring purposes"
+      ],
+      "buyer": "0x0bf4633d731c8d2bc0b1a39acf9317af117efdc5",
+      "agent": "0xe1d9167ae156bfd14662db2e885da3b29bcea540",
+      "amount_wei": "50000000000000000",
+      "status": "settled",
+      "evidence_url": "https://example.com/",
+      "verdict": {
+        "results": [
+          {
+            "criterion": "The evidence page heading or title is Example Domain",
+            "pass": true
+          },
+          {
+            "criterion": "The evidence states the domain is for use in documentation examples without needing permission",
+            "pass": true
+          },
+          {
+            "criterion": "The evidence states it is not a service and to avoid relying on it for testing and monitoring purposes",
+            "pass": true
+          }
+        ],
+        "score": 100,
+        "band": "full",
+        "reasoning": "1: <title>Example Domain</title> matches. 2: para states 'for use in documentation examples without needing permission'. 3: para states 'This is not a service; avoid relying on it for testing and monitoring purposes'."
+      },
+      "appeal_used": false,
+      "appealer": "",
+      "rebuttal": "",
+      "agent_payout_wei": "50000000000000000",
+      "buyer_refund_wei": "0",
+      "agent_payout_route": "emitted",
+      "buyer_refund_route": "none"
+    },
+    "reputation": {
+      "buyer": {
+        "address": "0x0bf4633d731c8d2bc0b1a39acf9317af117efdc5",
+        "won_as_agent": 0,
+        "lost_as_agent": 0,
+        "split_as_agent": 0,
+        "posted_as_buyer": 1,
+        "claimable_wei": "0"
+      },
+      "agent": {
+        "address": "0xe1d9167ae156bfd14662db2e885da3b29bcea540",
+        "won_as_agent": 1,
+        "lost_as_agent": 0,
+        "split_as_agent": 0,
+        "posted_as_buyer": 0,
+        "claimable_wei": "0"
+      }
+    },
+    "balancesWei": {
+      "buyer": "948362489749983715",
+      "agent": "149921371999999177",
+      "court": "0"
+    }
+  },
+  "deployedAt": "2026-12-16T06:39:53.215Z"
+}

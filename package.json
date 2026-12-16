@@ -1,0 +1,20 @@
+{
+  "name": "agent-work-court",
+  "version": "1.0.0",
+  "description": "Agent Work Court: GenLayer Intelligent Contracts for rubric-judged agent work escrow (Studionet)",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v",
+    "demo": "node scripts/demo.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "genlayer-js": "^2.2.1"
+  },
+  "type": "module"
+}
