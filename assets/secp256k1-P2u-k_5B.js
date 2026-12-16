@@ -1,0 +1,1 @@
+export{w as secp256k1}from"./dist-i2hz8Me6.js";
