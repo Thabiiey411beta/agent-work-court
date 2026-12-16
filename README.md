@@ -15,7 +15,7 @@ Built for the GenLayer Builders program (Projects + Intelligent Contracts catego
 | AgentWorkCourt | `0x9bdBA2f9156d3630a3D76897093FAB8210C54D06` |
 | RubricJudge | `0x7C655F92e0ffAf6EddB1F5Af51E416FFf2938F4E` |
 
-Frontend: https://agent-work-court.vercel.app
+Frontend: https://thabiiey411beta.github.io/agent-work-court/
 
 ## Why GenLayer is central
 
